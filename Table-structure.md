@@ -1,4 +1,4 @@
-Tabellen von MH0.1
+# Tabellen von MH0.1
 
 ***
 
@@ -71,4 +71,33 @@ Tabellen von MH0.1
 **settings**
 - name (STRING)
 - value (OBJECT)
+
+# Tabellen von MH2
+
+**auth_assignment**
+
+**auth_item**
+
+**auth_item_child**
+
+**auth_rule**
+
+**person**
+- firstName (STRING)
+- middleName (STRING)
+- lastName (STRING)
+- nickName (STRING)
+- prefix (STRING)
+- suffix (STRING)
+- gender (STRING)
+- emails (OBJECT)
+- dates (OBJECT)
+- contacts (OBJECT)
+- custom (OBJECT)
+- address (OBJECT)
+- tags (ARRAY)
+- status (ARRAY)
+- primaryContact (STRING)
+- hasAvatar (BOOL)
+- search (STRING)
 

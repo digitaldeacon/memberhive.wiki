@@ -10,3 +10,6 @@ http://simplechurchcrm.com/features.aspx
 
 # ChurchDesk
 http://www.churchdesk.com/de/
+
+# Shelby
+https://www.shelbynext.com/membership

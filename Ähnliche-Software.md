@@ -13,3 +13,6 @@ http://www.churchdesk.com/de/
 
 # Shelby
 https://www.shelbynext.com/membership
+
+# Church Memberlink 🤣 
+https://churchmemberlink.com/wp/

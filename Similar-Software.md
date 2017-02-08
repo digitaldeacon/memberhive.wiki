@@ -1,6 +1,6 @@
 # Elvanto
 https://www.elvanto.com/
-> This is by far the best software we tested so far. If you need the kitchen sink of features, coupled with a great price and good design then this software is for you. If you need something smaller, stay tuned.
+> This is by far the best software we have tested. If you need the kitchen sink of features, coupled with a great price and good design then this software is for you. If you need something smaller, stay tuned.
 
 # Onebody
 https://church.io/onebody/

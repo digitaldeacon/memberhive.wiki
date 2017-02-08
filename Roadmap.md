@@ -16,3 +16,4 @@ The issues will be included in on of the milestones. Here we list the modules th
 * google maps for persons and single person
 * export API
 * communication (email, mass-email, sms?)
+* integrations (third party api usages)

@@ -8,8 +8,8 @@ The issues will be included in on of the milestones. Here we list the modules th
 
 ## Needs (order of importance)
 1. list persons
-* view person (memos, edit, avatar, activities, groups)
-* memos
+* view person (interactions, edit, manage avatar, groups)
+* interactions (notes and true interactions)
 * reports
 * import API
 * search filter for person list

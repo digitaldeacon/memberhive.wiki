@@ -13,6 +13,7 @@ The issues will be included in on of the milestones. Here we list the modules th
 * reports
 * import API
 * search filter for person list
+* sermon management
 * google maps for persons and single person
 * export API
 * communication (email, mass-email, sms?)
